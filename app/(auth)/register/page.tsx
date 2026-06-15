@@ -31,6 +31,8 @@ export default function RegisterPage() {
     if (error) {
       if (error.message.includes('rate limit')) {
         toast.error('メール送信の上限に達しました。しばらく待ってから再試行してください。')
+      } else if (error.message.includes('already registered') || error.message.includes('already been registered')) {
+        toast.error('このメールアドレスはすでに登録されています。ログインページからサインインしてください。')
       } else {
         toast.error('登録に失敗しました: ' + error.message)
       }
