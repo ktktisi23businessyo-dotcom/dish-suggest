@@ -2,8 +2,15 @@
 
 「今日何を作ろうか」という毎日の悩みを AI が解決する料理提案アプリです。
 
-<!-- スクリーンショットは Vercel デプロイ後に追加してください -->
-<!-- ![スクリーンショット](./public/screenshot.png) -->
+## スクリーンショット
+
+| ログイン | 料理提案・レシピ |
+|---------|--------------|
+| ![ログイン](./public/screenshots/login.png) | ![料理提案](./public/screenshots/recipe.png) |
+
+| 好み設定 | マイページ |
+|---------|---------|
+| ![好み設定](./public/screenshots/preferences.png) | ![マイページ](./public/screenshots/mypage.png) |
 
 ## 機能
 
@@ -19,7 +26,7 @@
 
 ## 技術スタック
 
-- **フレームワーク**: [Next.js 14](https://nextjs.org/) (App Router)
+- **フレームワーク**: [Next.js 16](https://nextjs.org/) (App Router)
 - **言語**: TypeScript
 - **認証 / DB**: [Supabase](https://supabase.com/) (Auth + PostgreSQL)
 - **AI**: [OpenAI API](https://platform.openai.com/) (gpt-4o-mini)
